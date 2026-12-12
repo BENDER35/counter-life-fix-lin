@@ -47,3 +47,20 @@ sudo apt install --install-recommends libpulse0:i386 pipewire-alsa:i386 libspa-0
 15.  dadle a new game-seleccionais la dificultad y se arrancara el juego sin problemas
 
 bueno, pues esto es todo, disfruten de este super-mod
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`ver README`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/counter-life-fix-lin.cmd` / `windows/counter-life-fix-lin.ps1` | `powershell -ExecutionPolicy Bypass -File windows\counter-life-fix-lin.ps1 --list` · `windows\counter-life-fix-lin.cmd` |
+| Android (APK) | `android/counter-life-fix-lin.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/counter-life-fix-lin.sh` | `bash termux/counter-life-fix-lin.sh --install` · `bash termux/counter-life-fix-lin.sh --list` · `bash termux/counter-life-fix-lin.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/counter-life-fix-lin · GitLab: https://gitlab.com/BENDER_5000/counter-life-fix-lin
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
